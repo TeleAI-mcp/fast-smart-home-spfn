@@ -1,2 +1,3 @@
-# fast-smart-home-spfn
-Automated issue comment bot repository
+# Fast Smart Home Spfn
+
+Automated issue comment bot repository.
